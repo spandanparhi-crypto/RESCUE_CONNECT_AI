@@ -1,3 +1,29 @@
+# RESCUE-CONNECT
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Flask](https://img.shields.io/badge/Flask-Backend-black?logo=flask)
+![FastAPI](https://img.shields.io/badge/FastAPI-API-009688?logo=fastapi)
+![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite)
+![Google Maps API](https://img.shields.io/badge/Google_Maps-API-4285F4?logo=googlemaps)
+![Twilio](https://img.shields.io/badge/Twilio-SMS-F22F46?logo=twilio)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-Real--Time-010101?logo=socketdotio)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-AI-F7931E?logo=scikitlearn)
+![Chart.js](https://img.shields.io/badge/Chart.js-Visualization-FF6384?logo=chartdotjs)
+![OpenWeather API](https://img.shields.io/badge/OpenWeather-API-EB6E4B)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Project-Active-success)
+![Version](https://img.shields.io/badge/Version-1.0-blue)
+![Contributions](https://img.shields.io/badge/Contributions-Welcome-brightgreen)
+![Made With Love](https://img.shields.io/badge/Made%20with-❤-red)
+![GitHub Stars](https://img.shields.io/github/stars/your-username/rescue-connect?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/your-username/rescue-connect?style=social)
+![GitHub Issues](https://img.shields.io/github/issues/your-username/rescue-connect)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/your-username/rescue-connect)
+
 # Smart Emergency Alert & Disaster Response System
 
 A working full-stack prototype: Flask + SQLite backend, Bootstrap +
