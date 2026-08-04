@@ -1,0 +1,74 @@
+{
+  "en": {
+    "app_name": "Smart Emergency Alert & Disaster Response System",
+    "sos": "SOS", "report_emergency": "Report Emergency", "dashboard": "Dashboard",
+    "live_map": "Live Map", "history": "History", "analytics": "Analytics",
+    "chatbot": "AI Chatbot", "profile": "Profile", "settings": "Settings",
+    "login": "Login", "register": "Register", "logout": "Logout",
+    "welcome": "Welcome", "submit": "Submit", "status": "Status",
+    "priority": "Priority", "nearby_safe_places": "Nearby Safe Places"
+  },
+  "hi": {
+    "app_name": "स्मार्ट आपातकालीन चेतावनी और आपदा प्रतिक्रिया प्रणाली",
+    "sos": "एसओएस", "report_emergency": "आपातकाल दर्ज करें", "dashboard": "डैशबोर्ड",
+    "live_map": "लाइव मानचित्र", "history": "इतिहास", "analytics": "विश्लेषण",
+    "chatbot": "एआई चैटबॉट", "profile": "प्रोफाइल", "settings": "सेटिंग्स",
+    "login": "लॉगिन", "register": "पंजीकरण करें", "logout": "लॉगआउट",
+    "welcome": "स्वागत है", "submit": "जमा करें", "status": "स्थिति",
+    "priority": "प्राथमिकता", "nearby_safe_places": "नज़दीकी सुरक्षित स्थान"
+  },
+  "or": {
+    "app_name": "ସ୍ମାର୍ଟ ଜରୁରୀକାଳୀନ ଚେତାବନୀ ଓ ବିପର୍ଯ୍ୟୟ ପ୍ରତିକ୍ରିୟା ପ୍ରଣାଳୀ",
+    "sos": "ଏସଓଏସ", "report_emergency": "ଜରୁରୀକାଳୀନ ରିପୋର୍ଟ କରନ୍ତୁ", "dashboard": "ଡ୍ୟାସବୋର୍ଡ",
+    "live_map": "ଲାଇଭ ମାନଚିତ୍ର", "history": "ଇତିହାସ", "analytics": "ବିଶ୍ଳେଷଣ",
+    "chatbot": "ଏଆଇ ଚାଟବଟ", "profile": "ପ୍ରୋଫାଇଲ", "settings": "ସେଟିଂସ",
+    "login": "ଲଗଇନ", "register": "ପଞ୍ଜୀକରଣ", "logout": "ଲଗଆଉଟ",
+    "welcome": "ସ୍ୱାଗତ", "submit": "ଦାଖଲ କରନ୍ତୁ", "status": "ସ୍ଥିତି",
+    "priority": "ପ୍ରାଥମିକତା", "nearby_safe_places": "ନିକଟସ୍ଥ ସୁରକ୍ଷିତ ସ୍ଥାନ"
+  },
+  "ta": {
+    "app_name": "ஸ்மார்ட் அவசர எச்சரிக்கை மற்றும் பேரிடர் மேலாண்மை அமைப்பு",
+    "sos": "எஸ்ஓஎஸ்", "report_emergency": "அவசரத்தை புகாரளிக்க", "dashboard": "டாஷ்போர்டு",
+    "live_map": "நேரடி வரைபடம்", "history": "வரலாறு", "analytics": "பகுப்பாய்வு",
+    "chatbot": "ஏஐ சாட்பாட்", "profile": "சுயவிவரம்", "settings": "அமைப்புகள்",
+    "login": "உள்நுழைய", "register": "பதிவு செய்க", "logout": "வெளியேறு",
+    "welcome": "வரவேற்பு", "submit": "சமர்ப்பிக்க", "status": "நிலை",
+    "priority": "முன்னுரிமை", "nearby_safe_places": "அருகிலுள்ள பாதுகாப்பான இடங்கள்"
+  },
+  "bn": {
+    "app_name": "স্মার্ট জরুরি সতর্কতা ও দুর্যোগ প্রতিক্রিয়া ব্যবস্থা",
+    "sos": "এসওএস", "report_emergency": "জরুরি রিপোর্ট করুন", "dashboard": "ড্যাশবোর্ড",
+    "live_map": "লাইভ মানচিত্র", "history": "ইতিহাস", "analytics": "বিশ্লেষণ",
+    "chatbot": "এআই চ্যাটবট", "profile": "প্রোফাইল", "settings": "সেটিংস",
+    "login": "লগইন", "register": "নিবন্ধন", "logout": "লগআউট",
+    "welcome": "স্বাগতম", "submit": "জমা দিন", "status": "অবস্থা",
+    "priority": "অগ্রাধিকার", "nearby_safe_places": "কাছাকাছি নিরাপদ স্থান"
+  },
+  "te": {
+    "app_name": "స్మార్ట్ ఎమర్జెన్సీ అలర్ట్ & డిజాస్టర్ రెస్పాన్స్ సిస్టమ్",
+    "sos": "ఎస్ఓఎస్", "report_emergency": "అత్యవసరం నివేదించండి", "dashboard": "డాష్‌బోర్డ్",
+    "live_map": "ప్రత్యక్ష మ్యాప్", "history": "చరిత్ర", "analytics": "విశ్లేషణ",
+    "chatbot": "AI చాట్‌బాట్", "profile": "ప్రొఫైల్", "settings": "సెట్టింగ్‌లు",
+    "login": "లాగిన్", "register": "నమోదు", "logout": "లాగ్అవుట్",
+    "welcome": "స్వాగతం", "submit": "సమర్పించండి", "status": "స్థితి",
+    "priority": "ప్రాధాన్యత", "nearby_safe_places": "సమీప సురక్షిత ప్రదేశాలు"
+  },
+  "kn": {
+    "app_name": "ಸ್ಮಾರ್ಟ್ ತುರ್ತು ಎಚ್ಚರಿಕೆ ಮತ್ತು ವಿಪತ್ತು ಪ್ರತಿಕ್ರಿಯೆ ವ್ಯವಸ್ಥೆ",
+    "sos": "ಎಸ್ಓಎಸ್", "report_emergency": "ತುರ್ತು ಸ್ಥಿತಿ ವರದಿ ಮಾಡಿ", "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "live_map": "ಲೈವ್ ನಕ್ಷೆ", "history": "ಇತಿಹಾಸ", "analytics": "ವಿಶ್ಲೇಷಣೆ",
+    "chatbot": "AI ಚಾಟ್‌ಬಾಟ್", "profile": "ಪ್ರೊಫೈಲ್", "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "login": "ಲಾಗಿನ್", "register": "ನೋಂದಣಿ", "logout": "ಲಾಗ್‌ಔಟ್",
+    "welcome": "ಸ್ವಾಗತ", "submit": "ಸಲ್ಲಿಸಿ", "status": "ಸ್ಥಿತಿ",
+    "priority": "ಆದ್ಯತೆ", "nearby_safe_places": "ಹತ್ತಿರದ ಸುರಕ್ಷಿತ ಸ್ಥಳಗಳು"
+  },
+  "mr": {
+    "app_name": "स्मार्ट आणीबाणी सतर्कता आणि आपत्ती प्रतिसाद प्रणाली",
+    "sos": "एसओएस", "report_emergency": "आणीबाणी नोंदवा", "dashboard": "डॅशबोर्ड",
+    "live_map": "थेट नकाशा", "history": "इतिहास", "analytics": "विश्लेषण",
+    "chatbot": "एआय चॅटबॉट", "profile": "प्रोफाइल", "settings": "सेटिंग्ज",
+    "login": "लॉगिन", "register": "नोंदणी करा", "logout": "लॉगआउट",
+    "welcome": "स्वागत आहे", "submit": "सबमिट करा", "status": "स्थिती",
+    "priority": "प्राधान्य", "nearby_safe_places": "जवळपासची सुरक्षित ठिकाणे"
+  }
+}
